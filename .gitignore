@@ -1,0 +1,16 @@
+# Secretos y variables de entorno
+**/.env
+
+# Dependencias y logs
+**/node_modules/
+**/vendor/
+**/storage/logs/*.log
+**/storage/framework/cache/*
+**/storage/framework/sessions/*
+**/storage/framework/views/*
+
+# Sistema operativo e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
