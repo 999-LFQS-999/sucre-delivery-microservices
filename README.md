@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:059669,100:10B981&height=200&section=header&text=Delivery%20Sucre%20Microservices&fontSize=42&fontColor=F8FAFC&desc=Nginx%20API%20Gateway%20%2B%20Node.js%20%2B%20Laravel%2012%20%2B%20MongoDB%2C%20MySQL%20%26%20PostgreSQL&descSize=16&descColor=D1FAE5" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:059669,100:10B981&height=200&section=header&text=Delivery%20Sucre%20Microservices&fontSize=42&fontColor=F8FAFC&desc=Nginx%20API%20Gateway%20%2B%20Node.js%20%2B%20Laravel%2012%20%2B%20MongoDB%2C%20MySQL%20%2B%20PostgreSQL&descSize=16&descColor=D1FAE5" width="100%" />
 
 # 🛵 Delivery Sucre — Arquitectura de Microservicios Políglota en Docker + Nginx
 
@@ -21,10 +21,10 @@
 ### Arquitectura de Despliegue y Red Interna
 
 ```mermaid
-graph TD
+flowchart TD
     Client["Cliente / Postman / Navegador"] -->|HTTP :80| Gateway["Nginx API Gateway (Rate Limit + Versionado v2)"]
 
-    subgraph DockerNet ["DOCKER NETWORK: appnet"]
+    subgraph DockerNet["DOCKER NETWORK: appnet"]
         Gateway -->|/api/v1/users, /api/v1/login| ServiceUsers["users :3001 (Node.js 24 + Express)"]
         Gateway -->|/api/v1/restaurants, /api/v1/dishes| ServiceRestaurants["restaurants :3002 (Node.js 24 + Express)"]
         Gateway -->|/api/v1/orders, /api/v2/orders| ServiceOrders["orders :8000 (Laravel 12 + PHP 8.4)"]
